@@ -23,6 +23,8 @@ They are ammunition like any other arrow: a bow draws them, a crossbow loads the
 - **A fire arrow** is an arrow on fire, the same as one from a bow with Flame, so everything the game already does with a burning arrow it does: a mob or player it hits burns, TNT it strikes is lit, a candle or campfire catches. It also sets fire on the face it strikes, as flint and steel would, so wood and anything else that burns catches; not on ground its shooter could not build on. Water and rain put it out. Once it lands it is a plain arrow to pick up, the charge spent.
 - **An explosive arrow** explodes where it hits, block or creature, and is gone. Under TNT's force: it takes a bite out of a wall rather than a room out of a house. The shooter is who the explosion answers to.
 
+Two of them answer to what ops have trusted the shooter with on Pandorical's trust page. An explosive arrow from someone without explosives lands as a plain arrow. A fire arrow from someone without fire still burns what it hits, but sets no fire where it lands. Arrows from dispensers and mobs answer to nobody.
+
 ## At the fletching table
 
 With [Fletch Craft](https://github.com/fatlard1993/fletch-craft) installed, the fletching table makes them too:
