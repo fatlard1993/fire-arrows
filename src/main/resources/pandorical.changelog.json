@@ -4,6 +4,9 @@
 		"They are ammunition like any other arrow, so a bow, a crossbow and a dispenser all fire them."
 	],
 	"versions": {
+		"1.0.10": [
+			"A mod menu icon: its three arrows landed, a fire arrow burning in oak planks, an explosive arrow bursting on stone, a torch arrow in the grass by its torch."
+		],
 		"1.0.9": [
 			"Describes itself in one short line of what it adds."
 		],
