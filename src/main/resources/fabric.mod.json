@@ -3,7 +3,7 @@
 	"id": "fire-arrows-justfatlard",
 	"version": "${version}",
 	"name": "Fire Arrows",
-	"description": "Torch, fire and explosive arrows",
+	"description": "Arrows that plant a torch, set things alight, or carry a block of TNT to where they land",
 	"authors": [
 		"justfatlard"
 	],
