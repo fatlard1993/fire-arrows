@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Ember", "disguise": "minecraft:blaze" },
     "name": "Fire Arrows",
     "icon": "fire-arrows-justfatlard:fire_arrow",
     "about": [
