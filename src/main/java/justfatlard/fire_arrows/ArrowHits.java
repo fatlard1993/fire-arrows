@@ -142,7 +142,7 @@ public final class ArrowHits {
 		if (torch != null && allowed && there.canBeReplaced() && there.getFluidState().isEmpty()
 				&& torch.canSurvive(level, at)) {
 			level.setBlockAndUpdate(at, torch);
-			level.playSound(null, at, SoundEvents.WOOD_PLACE, SoundSource.BLOCKS, 1.0F, 1.0F);
+			level.playSound(null, at, SoundEvents.WOOD.placeSound().orElseThrow().value(), SoundSource.BLOCKS, 1.0F, 1.0F);
 			return;
 		}
 
