@@ -4,6 +4,9 @@
 		"They are ammunition like any other arrow, so a bow, a crossbow and a dispenser all fire them."
 	],
 	"versions": {
+		"1.0.13": [
+			"The short description says what each arrow does where it lands."
+		],
 		"1.0.12": [
 			"The demo's guide is Ember as a blaze, where npcd is installed."
 		],
