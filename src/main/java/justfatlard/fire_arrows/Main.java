@@ -5,6 +5,7 @@ import justfatlard.pandorical.api.PandoricalApi;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
+import net.minecraft.core.dispenser.DispenseBehaviorIds;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -29,7 +30,7 @@ public class Main implements ModInitializer {
 		for (Charge charge : Charge.values()) {
 			Identifier id = Identifier.fromNamespaceAndPath(MOD_ID, charge.itemName());
 			CarryingArrowItem item = new CarryingArrowItem(charge,
-				new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id)));
+				new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id)).dispensed(DispenseBehaviorIds.DEFAULT_PROJECTILE));
 			Registry.register(BuiltInRegistries.ITEM, id, item);
 			ITEMS.put(charge, item);
 
