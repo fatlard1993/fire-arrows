@@ -127,6 +127,27 @@ public final class ArrowsLand implements FabricClientGameTest {
 					"an explosive arrow survived its own explosion");
 			});
 
+			// A dispenser fires one rather than dropping it: since 26.4 an item is dispensed as its component says, and
+			// one that says nothing is dropped
+			BlockPos dispenser = base.west(20);
+			server.runOnServer(s -> {
+				ServerLevel level = s.overworld();
+				level.setBlockAndUpdate(dispenser, Blocks.DISPENSER.defaultBlockState()
+					.setValue(net.minecraft.world.level.block.DispenserBlock.FACING, net.minecraft.core.Direction.UP));
+				((net.minecraft.world.level.block.entity.DispenserBlockEntity) level.getBlockEntity(dispenser))
+					.setItem(0, new ItemStack(Main.ITEMS.get(Charge.TORCH)));
+				level.setBlockAndUpdate(dispenser.east(), Blocks.REDSTONE_BLOCK.defaultBlockState());
+			});
+			context.waitTicks(10);
+			server.runOnServer(s -> {
+				ServerLevel level = s.overworld();
+				AABB above = new AABB(dispenser).inflate(1, 12, 1);
+				check(!level.getEntitiesOfClass(AbstractArrow.class, above).isEmpty(),
+					"the dispenser did not fire the torch arrow");
+				check(level.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class, above).isEmpty(),
+					"the dispenser dropped the torch arrow rather than firing it");
+			});
+
 			check(context.computeOnClient(client -> BuiltInRegistries.ITEM.containsKey(
 				net.minecraft.resources.Identifier.fromNamespaceAndPath(Main.MOD_ID, "explosive_arrow"))),
 				"the client does not know the arrows");
