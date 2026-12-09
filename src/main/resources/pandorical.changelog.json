@@ -4,6 +4,9 @@
 		"They are ammunition like any other arrow, so a bow, a crossbow and a dispenser all fire them."
 	],
 	"versions": {
+		"1.0.14": [
+			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+		],
 		"1.0.13": [
 			"The short description says what each arrow does where it lands."
 		],
