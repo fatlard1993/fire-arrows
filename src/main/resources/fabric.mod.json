@@ -8,7 +8,8 @@
 		"justfatlard"
 	],
 	"contact": {
-		"sources": "https://github.com/fatlard1993/fire-arrows"
+		"sources": "https://github.com/fatlard1993/fire-arrows",
+		"issues": "https://github.com/fatlard1993/fire-arrows/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/fire-arrows-justfatlard/icon.png",
