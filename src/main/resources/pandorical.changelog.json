@@ -9,7 +9,7 @@
 			"A dispenser fires these arrows again rather than dropping them, as 26.4 dispenses only what an item says to."
 		],
 		"1.0.14": [
-			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+			"Runs on Minecraft 26.4."
 		],
 		"1.0.13": [
 			"The short description says what each arrow does where it lands."
@@ -18,20 +18,13 @@
 			"The demo's guide is Ember as a blaze, where npcd is installed."
 		],
 		"1.0.11": [
-			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin.",
 			"A game stopped while saving its settings no longer leaves the file torn and read back as defaults."
 		],
 		"1.0.10": [
 			"A mod menu icon: its three arrows landed, a fire arrow burning in oak planks, an explosive arrow bursting on stone, a torch arrow in the grass by its torch."
 		],
-		"1.0.9": [
-			"Describes itself in one short line of what it adds."
-		],
 		"1.0.8": [
 			"A demo to play in PvP Dimensions' onboarding."
-		],
-		"1.0.7": [
-			"Drop changelog notes for changes nothing in the game shows."
 		],
 		"1.0.3": [
 			"A fire arrow sets no fire, and an explosive arrow lands as a plain one, for a player an op has not trusted with them."
