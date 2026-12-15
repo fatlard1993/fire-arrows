@@ -1,6 +1,6 @@
 # Fire Arrows
 
-A [Minecraft](https://minecraft.net) mod built on [Fabric](https://fabricmc.net) that adds three arrows that carry something to where they land.
+Three arrows that carry something to where they land: a torch, fire, or a block of TNT.
 
 ## Screenshots
 
@@ -33,7 +33,9 @@ With [Fletch Craft](https://github.com/fatlard1993/fletch-craft) installed, the 
 - a fire charge set among five arrows: five fire arrows, one more than the crafting table gives
 - a block of TNT set among five arrows: five explosive arrows
 
-## Settings
+## For server owners
+
+### Settings
 
 On the Fire Arrows page of the Pandorical mods menu, for ops, and in `config/fire-arrows.json`:
 
@@ -41,14 +43,14 @@ On the Fire Arrows page of the Pandorical mods menu, for ops, and in `config/fir
 |---------|---------|---|
 | Explosive arrows break blocks (`explosiveBreaksBlocks`) | on | Off, an explosive arrow still hurts what it hits and leaves the ground as it was |
 
-## Pandorical
+### Pandorical
 
 Fire Arrows runs on the server, and Pandorical is required: it delivers the three items, their names and their pictures to every client that joins. In flight each is the game's own arrow, so it is drawn the way any arrow is.
 
-## Development
+### Development
 
 Installing and building are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
