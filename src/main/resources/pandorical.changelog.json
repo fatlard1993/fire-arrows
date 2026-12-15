@@ -11,17 +11,11 @@
 		"1.0.14": [
 			"Runs on Minecraft 26.4."
 		],
-		"1.0.13": [
-			"The short description says what each arrow does where it lands."
-		],
 		"1.0.12": [
 			"The demo's guide is Ember as a blaze, where npcd is installed."
 		],
 		"1.0.11": [
 			"A game stopped while saving its settings no longer leaves the file torn and read back as defaults."
-		],
-		"1.0.10": [
-			"A mod menu icon: its three arrows landed, a fire arrow burning in oak planks, an explosive arrow bursting on stone, a torch arrow in the grass by its torch."
 		],
 		"1.0.8": [
 			"A demo to play in PvP Dimensions' onboarding."
