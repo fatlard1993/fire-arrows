@@ -19,7 +19,7 @@ They are ammunition like any other arrow: a bow draws them, a crossbow loads the
 
 ## Where they land
 
-- **A torch arrow** leaves its torch on the block it hits. Where a torch cannot go - a ceiling, water, ground the shooter may not build on - the torch drops there instead. The arrow itself is left stuck in the block and picks up as a plain arrow.
+- **A torch arrow** leaves its torch on the block it hits. Where a torch cannot go (a ceiling, water, ground the shooter may not build on), the torch drops there instead. The arrow itself is left stuck in the block and picks up as a plain arrow.
 - **A fire arrow** is an arrow on fire, the same as one from a bow with Flame, so everything the game already does with a burning arrow it does: a mob or player it hits burns, TNT it strikes is lit, a candle or campfire catches. It also sets fire on the face it strikes, as flint and steel would, so wood and anything else that burns catches; not on ground its shooter could not build on. Water and rain put it out. Once it lands it is a plain arrow to pick up, the charge spent.
 - **An explosive arrow** explodes where it hits, block or creature, and is gone. Under TNT's force: it takes a bite out of a wall rather than a room out of a house. The shooter is who the explosion answers to.
 
