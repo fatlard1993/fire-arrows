@@ -1,5 +1,7 @@
 # Fire Arrows
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/fire-arrows"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Three arrows that carry something to where they land: a torch, fire, or a block of TNT.
 
 ## Screenshots
