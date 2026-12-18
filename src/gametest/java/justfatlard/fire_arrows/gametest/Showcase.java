@@ -121,11 +121,8 @@ public final class Showcase implements FabricClientGameTest {
 		context.waitTicks(20);
 		server.runOnServer(s -> fire(s.overworld(), Charge.EXPLOSIVE,
 			Vec3.atCenterOf(wall.south(6).above(3)), Vec3.atCenterOf(wall.above(3))));
-		// Two frames, because they say different things: the blast as it goes, and the way through
-		// it left once the smoke is gone.
-		context.waitTicks(11);
-		shoot(context, "explosive-arrow");
-		context.waitTicks(60);
+		// The way through it left, once the smoke is gone.
+		context.waitTicks(71);
 		shoot(context, "explosive-arrow-hole");
 	}
 
