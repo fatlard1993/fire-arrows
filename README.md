@@ -4,8 +4,6 @@
 
 Three arrows that carry something to where they land: a torch, fire, or a block of TNT.
 
-## Screenshots
-
 ![The three of them: a torch arrow, a fire arrow and an explosive arrow](arrows.png)
 ![A torch arrow lights a wall from where you stand, in the dark](torch-arrow.png)
 ![An explosive arrow going off against a stone wall](explosive-arrow.png)
@@ -47,7 +45,7 @@ On the Fire Arrows page of the Pandorical mods menu, for ops, and in `config/fir
 
 ### Pandorical
 
-Fire Arrows runs on the server, and Pandorical is required: it delivers the three items, their names and their pictures to every client that joins. In flight each is the game's own arrow, so it is drawn the way any arrow is.
+Fire Arrows runs on the server, and needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Pandorical](https://github.com/fatlard1993/pandorical) there. Pandorical delivers the three items, their names and their pictures to every client that joins. In flight each is the game's own arrow, so it is drawn the way any arrow is.
 
 ### Development
 
