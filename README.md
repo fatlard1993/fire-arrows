@@ -45,7 +45,7 @@ On the Fire Arrows page of the Pandorical mods menu, for ops, and in `config/fir
 
 ### Pandorical
 
-Fire Arrows runs on the server, and needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Pandorical](https://github.com/fatlard1993/pandorical) there. Pandorical delivers the three items, their names and their pictures to every client that joins. In flight each is the game's own arrow, so it is drawn the way any arrow is.
+Fire Arrows runs on the server, and needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Pandorical](https://github.com/fatlard1993/pandorical) there. Pandorical delivers the three items, their names and their pictures to every player who joins, who needs it on their own game too: a server running it turns away a Java game without it. In flight each is the game's own arrow, so it is drawn the way any arrow is.
 
 ### Development
 
